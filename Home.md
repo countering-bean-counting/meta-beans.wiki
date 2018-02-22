@@ -1,7 +1,7 @@
-## Participation
+## Engagement (Participation)
 How much of what is being done? (macro view - focuses on HOW MUCH)
 
-### Types of Participation
+### Types of Engagement
 * Interest (Popularity)
 * Consuming
 * Contributing
