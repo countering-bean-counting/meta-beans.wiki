@@ -20,3 +20,18 @@
 * Search for arxiv articles about Github: http://arxiv.org:443/find/all/1/ti:+github/0/1/0/all/0/1
 * Coding Together at Scale: GitHub as a Collaborative Social Network
   * https://arxiv.org/abs/1407.2535
+* Open source software development as a special type of academic research: Critique of vulgar Raymondism - http://journals.uic.edu/ojs/index.php/fm/article/view/696
+* The Penguin’s Window: Corporate Brands From an Open-Source Perspective - http://journals.sagepub.com/doi/abs/10.1177/0092070305284972
+* Comparing motivations of individual programmers and firms to take part in the open source movement: From community to business - https://link.springer.com/article/10.1007/s12130-006-1003-9
+* Open‐Source Software Development and Distributed Innovation - https://academic.oup.com/oxrep/article-abstract/17/2/248/336991
+* Gift economies in the development of open source software: anthropological reflections - https://www.sciencedirect.com/science/article/pii/S0048733303000532
+*  Altmetrics: A new emerging issue for dental research scientists - http://go.galegroup.com/ps/anonymous?id=GALE%7CA401162183&sid=googleScholar&v=2.1&it=r&linkaccess=fulltext&issn=23192038&p=AONE&sw=w&authCount=1&isAnonymousEntry=true
+* Are alternative metrics still alternative? - http://onlinelibrary.wiley.com/doi/10.1002/bult.2013.1720390411/full
+* Analyzing GitHub as a Collaborative Software Development Platform: A Systematic Review - http://dspace.library.uvic.ca/handle/1828/7953
+* A Tie Strength Model For Reconstructing Collaboration Networks on GitHub A study of the Ruby on Rails project network - https://dspace.library.uu.nl/handle/1874/298574
+* StackOverflow and GitHub: Associations between Software Development and Crowdsourced Knowledge - http://ieeexplore.ieee.org/abstract/document/6693332/?reload=true
+* Exploring the patterns of social behavior in GitHub - https://dl.acm.org/citation.cfm?id=2666571
+* Visualizing collaboration and influence in the open-source software community - https://dl.acm.org/citation.cfm?id=1985476
+* Influence of social and technical factors for evaluating contribution in GitHub - https://dl.acm.org/citation.cfm?id=2568315
+* Social coding in GitHub: transparency and collaboration in an open software repository - https://dl.acm.org/citation.cfm?id=2145396
+
