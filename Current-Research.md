@@ -41,3 +41,7 @@
 * Social coding in GitHub: transparency and collaboration in an open software repository - https://dl.acm.org/citation.cfm?id=2145396
 * Open collaboration in the public sector: The case of social coding on GitHub - https://www.sciencedirect.com/science/article/pii/S0740624X15300095
 * 
+
+## Institutions + Individuals
+*
+
