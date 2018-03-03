@@ -43,5 +43,5 @@
 * 
 
 ## Institutions + Individuals
-*
+* Dawn Foster - http://fastwonderblog.com/wp-content/uploads/2014/12/ResearchProposalv2.pdf
 
