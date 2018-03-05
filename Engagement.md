@@ -21,3 +21,9 @@ Key difference from Influence - focus on HOW MUCH
 ### Depends-on
 
 ### Re-use (Ancestry)
+
+* Notes from Facebook presentation at WiDS2018 - Lada Adamic
+ * MEME AS GENE: meme == "gene" - how far can we take this analogy?
+ * gene is text + copy instructions - how to identify mutations
+ * could you have predicted this? Yul - mathematical theory of evolution 
+ * (use Gini coefficient) measure mutation rate
