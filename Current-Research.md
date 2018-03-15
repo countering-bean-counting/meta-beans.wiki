@@ -40,7 +40,13 @@
 * Influence of social and technical factors for evaluating contribution in GitHub - https://dl.acm.org/citation.cfm?id=2568315
 * Social coding in GitHub: transparency and collaboration in an open software repository - https://dl.acm.org/citation.cfm?id=2145396
 * Open collaboration in the public sector: The case of social coding on GitHub - https://www.sciencedirect.com/science/article/pii/S0740624X15300095
-* 
+* Quality in open data digital based ecosystem (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2017/S159.pdf
+* Supporting service innovation via evaluation: a future-oriented, systematic, and multi-actor approach (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2017/S146.pdf
+* Customer Orientation in Industrial Service Innovation (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2016/S131.pdf
+* Lightweight adaptation to situational changes in classifiers of multimodal human data (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2016/S125.pdf
+* Collaborative learning with users as an enabler of service innovation (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2015/S110.pdf
+* The role of attraction and control boundaries in value creation – dyadic exploration of strategic buyer-supplier relationships (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2015/S90.pdf
+* Knowledge creation in foresight a practice- and systems-oriented view (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2015/S121.pdf
 
 ## Institutions + Individuals
 * Dawn Foster - http://fastwonderblog.com/wp-content/uploads/2014/12/ResearchProposalv2.pdf
