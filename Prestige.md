@@ -22,5 +22,9 @@ Key Difference from "Participation" - Focus on WHO
 
 #### Conferences
 
+## Existing Research
+
+* "Community Interaction and Conflict on the Web" - http://snap.stanford.edu/conflict/
+
 
 
