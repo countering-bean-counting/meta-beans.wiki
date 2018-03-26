@@ -47,6 +47,8 @@
 * Collaborative learning with users as an enabler of service innovation (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2015/S110.pdf
 * The role of attraction and control boundaries in value creation – dyadic exploration of strategic buyer-supplier relationships (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2015/S90.pdf
 * Knowledge creation in foresight a practice- and systems-oriented view (VTT, Finland) - http://www.vtt.fi/inf/pdf/science/2015/S121.pdf
+* "Community Interaction and Conflict on the Web" - http://snap.stanford.edu/conflict/
+* "Do Your Online Friends Make You Pay? A Randomized Field Experiment in an Online Music Social Network" https://www.misrc.umn.edu/Papers/Research%20Papers/Bapna_Umyarov_LastFM.pdf
 
 ## Institutions + Individuals
 * Dawn Foster - http://fastwonderblog.com/wp-content/uploads/2014/12/ResearchProposalv2.pdf
