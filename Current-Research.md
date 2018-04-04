@@ -1,5 +1,10 @@
 ## Currently Reading
 * Gift economies in the development of open source software: anthropological reflections - https://www.researchgate.net/publication/2589753_Gift_economies_in_the_development_of_open_source_software_Anthropological_reflections_David_Zeitlyn
+* Coding Together at Scale: GitHub as a Collaborative Social Network - https://arxiv.org/abs/1407.2535
+* Altruistic individuals, selfish firms? The structure of motivation in Open Source software 
+ - https://pdfs.semanticscholar.org/024c/c183b97940cce796951c4eef4a15afe4d65e.pdf
+* Open-Source Software Development, An overview of new research on innovators’ incentives and the innovation
+process - https://pdfs.semanticscholar.org/760e/871a887bd77761570f490e89e067607c50b0.pdf
 
 ## Summaries
 
@@ -24,8 +29,6 @@
 * Yu Y, Yin G, Wang HM, Wang T (2014) Exploring the patterns of social behavior in Github. In: Proceedings of the 1st international workshop on crowd-based software development methods and technologies, CrowdSoft 2014, Hong Kong, China, November 17, 2014, pp 31–36
 * Yu Y, Wang HM, Filkov V, Devanbu PT, Vasilescu B (2015) Wait for it: determinants of pull request evaluation latency on Github. In: 12th IEEE/ACM working conference on mining software repositories, MSR 2015, Florence, Italy, May 16–17, 2015, pp 367–371
 * Search for arxiv articles about Github: http://arxiv.org:443/find/all/1/ti:+github/0/1/0/all/0/1
-* Coding Together at Scale: GitHub as a Collaborative Social Network
-  * https://arxiv.org/abs/1407.2535
 * Open source software development as a special type of academic research: Critique of vulgar Raymondism - http://journals.uic.edu/ojs/index.php/fm/article/view/696
 * The Penguin’s Window: Corporate Brands From an Open-Source Perspective - http://journals.sagepub.com/doi/abs/10.1177/0092070305284972
 * Comparing motivations of individual programmers and firms to take part in the open source movement: From community to business - https://link.springer.com/article/10.1007/s12130-006-1003-9
