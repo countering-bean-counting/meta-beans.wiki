@@ -1,8 +1,7 @@
 ## Currently Reading
 * Gift economies in the development of open source software: anthropological reflections - https://www.researchgate.net/publication/2589753_Gift_economies_in_the_development_of_open_source_software_Anthropological_reflections_David_Zeitlyn
 * Coding Together at Scale: GitHub as a Collaborative Social Network - https://arxiv.org/abs/1407.2535
-* Altruistic individuals, selfish firms? The structure of motivation in Open Source software 
- - https://pdfs.semanticscholar.org/024c/c183b97940cce796951c4eef4a15afe4d65e.pdf
+* Altruistic individuals, selfish firms? The structure of motivation in Open Source software - https://pdfs.semanticscholar.org/024c/c183b97940cce796951c4eef4a15afe4d65e.pdf
 * Open-Source Software Development, An overview of new research on innovators’ incentives and the innovation
 process - https://pdfs.semanticscholar.org/760e/871a887bd77761570f490e89e067607c50b0.pdf
 
