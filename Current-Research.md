@@ -1,6 +1,6 @@
 ## Prestige
 
- * Summaries are available here - https://github.com/imminent-eminence/imminent-eminence/wiki/Paradigms
+ * Summaries are available here - https://github.com/imminent-eminence/imminent-eminence/wiki/
  * Gift economies in the development of open source software: anthropological reflections - https://www.researchgate.net/publication/2589753_Gift_economies_in_the_development_of_open_source_software_Anthropological_reflections_David_Zeitlyn
  * Lima A, Rossi L, Musolesi M (2014) Coding together at scale: Github as a collaborative social network. CoRR. arXiv:1407.2535
  * Altruistic individuals, selfish firms? The structure of motivation in Open Source software - https://pdfs.semanticscholar.org/024c/c183b97940cce796951c4eef4a15afe4d65e.pdf
