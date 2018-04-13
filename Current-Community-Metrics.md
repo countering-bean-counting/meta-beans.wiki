@@ -19,8 +19,25 @@
   * This statement is uninformed. They should consider economic and employment trends.
     * "...overall decrease of total OpenStack contributors. The same is true when examining the level of
 activity. These trends may indicate the overall maturation of the OpenStack project itself."
-
-
+    * In 2016, HPE laid off a huge portion of its openstack contributors and Intel shut down the OSIC.
+  * The contributor distribution plots show a higher proportion of UNIDENTIFIED gender contributors than women. 
+  * Nova is listed in the top 10 for having female authors. That doesn't sound right to me. Also the ratios don't make sense, unless they are percentages without the %.
+    * Num authors:97 num commits:766 authors (women/total) 16.19 commits: (women/total) 7.43
+    * Doesn't list the portion of unidentified
+    * Given the high proportion of unidentified, leaderboard is inappropriate
+    * Should consider gender of CORE contributors (weight somehow)
+    * The proportion of female commits in Nova seems high -- doesn't show the distribution of the commits among the identified women (eg, were all of them by like 1 or 2 women?)
+  * Number of commits by gender over time + Number of developers by gender authoring those commits over time
+    * unidentified gender is higher than female
+    * Totals don't tells us much, plot makes it hard to really see rate of change.
+    * needs to error check against unidentified (does proportion of unid'ed go up when prop of women goes down?)
+    * needs qualitative check of unid'ed - take a sample and either survey or try to identify them manually, what proportion of the sample are female and what could this suggest about the unid'ed?
+    * also instead of full proportion, given un'ided, I'd just take a sample and find proportions of the sample
+    * alternatives
+      * distribution of commits (how many by same women)
+      * retention - how many continued to commit in the 4 years
+      * proportion of women rate of change over time (increase/decrease) 
+ 
 ### Meego 
 * https://web.archive.org/web/20130529020832/http://wiki.meego.com/Metrics/Dashboard
 * Metrics proposed:
