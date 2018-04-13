@@ -6,6 +6,20 @@
 * http://activity.openstack.org/dash/reports/2015-q3/pdf/2015-q3_OpenStack_report.pdf
 * https://speakerdeck.com/jgbarah/the-quantitative-state-of-the-open-cloud-2015-edition
 * "Capabilities for open source technology innovation: a study of collaboration characteristics across OpenStack project participants", Allison Randal, not published, will provide link once available
+* Gender Diversity Analysis in the OpenStack Community (Bitergia + Intel) - http://superuser.openstack.org/wp-content/uploads/2017/12/Gender-Diversity-Analysis-in-the-OpenStack-Community-2017-S2.pdf
+  * Technical contributions - git + gerrit
+    * source code contributions
+    * code review contributions
+    * highest rank in gender diversity - by number of female contributors, and their respective activity.
+  * Non-technical contributions - mailing lists
+  * "Attendee" information - Openstack Foundation records (not public)
+  * How was gender designated for people in the Leadership/Governance section?
+    * Likely used bio and profile information on the linked webpages - eg, https://www.openstack.org/foundation/board-of-directors/
+    * via mtreinish: "...they probably used the foundation membership. Gender was a field in the metadata there" 
+  * This statement is uninformed. They should consider economic and employment trends.
+    * "...overall decrease of total OpenStack contributors. The same is true when examining the level of
+activity. These trends may indicate the overall maturation of the OpenStack project itself."
+
 
 ### Meego 
 * https://web.archive.org/web/20130529020832/http://wiki.meego.com/Metrics/Dashboard
