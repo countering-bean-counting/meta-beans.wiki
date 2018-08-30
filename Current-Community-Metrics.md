@@ -19,7 +19,7 @@
   * This statement is uninformed. They should consider economic and employment trends.
     * "...overall decrease of total OpenStack contributors. The same is true when examining the level of
 activity. These trends may indicate the overall maturation of the OpenStack project itself."
-    * In 2016, HPE laid off a huge portion of its openstack contributors and Intel shut down the OSIC.
+    * In 2016, there were mass layoffs from companies that had employed upstream Openstack contributors such as Hewlett-Packard Enterpries (HPE) and Intel shut down the OSIC (Open Stack Innovation Center)
   * The contributor distribution plots show a higher proportion of UNIDENTIFIED gender contributors than women. 
   * Nova is listed in the top 10 for having female authors. That doesn't sound right to me. Also the ratios don't make sense, unless they are percentages without the %.
     * Num authors:97 num commits:766 authors (women/total) 16.19 commits: (women/total) 7.43
@@ -31,8 +31,8 @@ activity. These trends may indicate the overall maturation of the OpenStack proj
     * unidentified gender is higher than female
     * Totals don't tells us much, plot makes it hard to really see rate of change.
     * needs to error check against unidentified (does proportion of unid'ed go up when prop of women goes down?)
-    * needs qualitative check of unid'ed - take a sample and either survey or try to identify them manually, what proportion of the sample are female and what could this suggest about the unid'ed?
-    * also instead of full proportion, given un'ided, I'd just take a sample and find proportions of the sample
+    * Needs a sample check of unidentified - take a sample and either survey or try to identify them manually, what proportion of the sample are female and what could this suggest about the unidentified?
+    * also instead of full proportion, given unidentified, I'd just take samples and predict proportions based on samples
     * alternatives
       * distribution of commits (how many by same women)
       * retention - how many continued to commit in the 4 years
