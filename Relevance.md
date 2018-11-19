@@ -1,4 +1,4 @@
-Key difference from Influence - focus on HOW MUCH
+Key difference from Prestige - focus on HOW MUCH
 
 # Areas of Focus 
 
